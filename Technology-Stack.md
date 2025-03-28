@@ -1,5 +1,11 @@
 # Technology Stack
 
+## Motivation
+
+An essential amount of productivity potential can sink into learning curves, adapting to namespaces and opinionated workflows, dealing with depencies and versions, and so forth. This is not where we want to invest our time, and therefore it is practically very valuable to lock-in with a set of technologies that cover our needs, and then become highly specialized in working with those.
+
+## Choosing Technologies
+
 How do you choose the technologies you work with day-to-day? First, we have two categories to consider here: 
 
 * Standard Technology
@@ -18,7 +24,6 @@ NOTE: Technologies should never be used or adopted "on a whim", but must be disc
 * `Talos` for all iterative inference experimentation
 * `Pandas` for the great majority of various data science workflows
 * `Numpy` for all other fundamental numerical computations
-* `FastAPI` for REST API building
 * `TinyDB` for document-oriented data management
 * `CSV` files for tabular data management
 * `TA` for technical analysis indicators
@@ -27,4 +32,5 @@ NOTE: Data visualization should always be done using the `plot()` method availab
 
 ## Optional Technologies
 
-TBA
+* `Jupyter Notebook` for a notebook-based development environment
+* `FastAPI` for REST API building
