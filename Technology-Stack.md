@@ -24,7 +24,7 @@ NOTE: Technologies should never be used or adopted "on a whim", but must be disc
 * `python-dotenv` for reading local environment variables
 * `tf.keras` as inference engine
 * `Talos` for all iterative inference experimentation
-* 'scikit-learn` for various machine learning and data analysis tools
+* `scikit-learn` for various machine learning and data analysis tools
 * `Pandas` for the great majority of various data science workflows
 * `Numpy` for all other fundamental numerical computations
 * `TinyDB` for document-oriented data management
