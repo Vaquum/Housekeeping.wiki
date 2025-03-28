@@ -9,6 +9,7 @@ The main org-level interface in GitHub mostly consists of a list of the current 
 - The only exception is high-level organization repositories (e.g., `Housekeeping` or `Spec`)
 - Always create a new repository based on `Vaquum/new-repository-template`
 - Use a clear and concise description that says in the shortest possible form what it is (e.g., _A suite of trading desk capabilities for Binance API_)
+- Add the custom labels from [Wiki/Labels](https://github.com/Vaquum/Housekeeping/wiki/Labels) to repository labels
 
 # Updating the README.md
 
