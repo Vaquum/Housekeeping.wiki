@@ -20,6 +20,7 @@ NOTE: Technologies should never be used or adopted "on a whim", but must be disc
 ## Standard Technologies
 
 * `Python 3.12` as the base for all programming tasks
+* `Conda` for virtual environments
 * `python-dotenv` for reading local environment variables
 * `tf.keras` as inference engine
 * `Talos` for all iterative inference experimentation
