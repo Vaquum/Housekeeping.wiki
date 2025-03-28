@@ -20,8 +20,10 @@ NOTE: Technologies should never be used or adopted "on a whim", but must be disc
 ## Standard Technologies
 
 * `Python 3.12` as the base for all programming tasks
+* `python-dotenv` for reading local environment variables
 * `tf.keras` as inference engine
 * `Talos` for all iterative inference experimentation
+* 'scikit-learn` for various machine learning and data analysis tools
 * `Pandas` for the great majority of various data science workflows
 * `Numpy` for all other fundamental numerical computations
 * `TinyDB` for document-oriented data management
@@ -32,5 +34,10 @@ NOTE: Data visualization should always be done using the `plot()` method availab
 
 ## Optional Technologies
 
+* `pymc` for probabilistic programming
+* `statsmodels` for classic statistical modelling
+* `arch` for financial econometric modelling
+* `pennylane` for quantum statistics
+* `psql` for relational data management
 * `Jupyter Notebook` for a notebook-based development environment
 * `FastAPI` for REST API building
